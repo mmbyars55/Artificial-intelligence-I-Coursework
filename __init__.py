@@ -6,11 +6,8 @@
 # DO NOT MODIFY
 # =========================================
 
+from .search_tree_node import SearchTreeNode
+from .search_result import SearchResults
+from .search_algorithms import SearchAlgorithms
 
-from .operand import Operand
-from .operator import Operator
-from .operator_tree_element import OperatorTreeElement
-from .operator_tree import OperatorTree
-
-__all__ = ['Operand', 'Operator', 'OperatorTreeElement', 'OperatorTree']
-
+__all__ = ['SearchTreeNode', 'SearchResults', 'SearchAlgorithms']
